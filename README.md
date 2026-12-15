@@ -14,6 +14,8 @@
 
 Помогаю малому бизнесу, экспертам и самозанятым получать больше заявок и тратить меньше времени на рутину. Беру задачу целиком: от идеи и структуры до запуска и поддержки.
 
+[Все проекты, демо и скриншоты](https://github.com/deemon1988/portfolio)
+
 ---
 
 ## 🌐 Сайты и лендинги
@@ -64,6 +66,17 @@
 - 📩 Результат расчёта можно отправить вам вместе с заявкой
 
 **Подойдёт для:** ремонта и строительства, производства, доставки, услуг с гибкой ценой.
+
+---
+
+## 📁 Избранные проекты
+
+- [УралКаркасСтрой](https://github.com/deemon1988/portfolio/blob/main/cases/ural-karkas-stroy/README.md): лендинг строительной компании с описанием услуг и формой заявки.
+- [Хвоя и Тишина](https://github.com/deemon1988/portfolio/blob/main/cases/hvoya-i-tishina/README.md): сайт загородного отеля с обычной и новогодней темами.
+- [Здоровый Лось](https://github.com/deemon1988/portfolio/blob/main/cases/barbershop-vk/README.md): бот во ВКонтакте для записи к мастеру, переноса и отмены визита.
+- [TutorFlow](https://github.com/deemon1988/portfolio/blob/main/cases/tutorflow/README.md): CRM репетиторского агентства с воронкой заявок, расписанием и чатом.
+- [Монтаж.План](https://github.com/deemon1988/portfolio/blob/main/cases/montazh-plan/README.md): CRM для выездных работ: доска заявок и календарь замеров и монтажей.
+- [Маршрут](https://github.com/deemon1988/portfolio/blob/main/cases/marshrut/README.md): калькулятор перевозки для Тильды с формой заявки и панелью тарифов.
 
 ---
 
