@@ -1,19 +1,33 @@
-## Hi there, I’m Dmitrii! 👋
+# Привет, я Дмитрий 
 
-<img src="https://img.shields.io/badge/-web_dev-orange" alt="Web Dev" width="60" />
-<img src="https://img.shields.io/badge/-ai-green?logo=openai" alt="AI" width="60" />
+Разрабатываю сайты, чат-ботов и бизнес-приложения. Ко мне можно обратиться, если нужно запустить сайт для новой услуги, принимать записи без переписки с администратором или перенести ручной расчёт стоимости в веб-калькулятор.
 
-## [🤖 Connect on GitHub](https://github.com/deemon1988)
+## Чем могу помочь
 
-🚀 **Tureiko Dmitrii — Web & AI Developer**
+- Сайты и лендинги: продумываю структуру страниц, адаптирую их под телефон, подключаю формы заявок и уведомления.
+- Чат-боты для Telegram и ВКонтакте: настраиваю ответы на частые вопросы, онлайн-запись и напоминания. При необходимости подключаю календарь или таблицу.
+- Калькуляторы и CRM: переношу правила расчёта в интерфейс, настраиваю учёт заявок, расписание и роли сотрудников.
 
-I turn ideas into digital reality: from sleek landing pages that convert to smart chatbots that work 24/7. My superpower? Combining clean Python code with modern web technologies and artificial intelligence.
+## Избранные проекты
 
-**I help businesses:**
-- Launch stunning, responsive websites and landing pages
-- Automate customer service with intelligent AI chatbots
-- Enhance user experience with smart, data‑driven features
+### Бот для записи в барбершоп
 
-Tech I use: Python, HTML/CSS, JavaScript, AI frameworks, APIs.
+В демо клиент выбирает услугу, мастера и свободное время прямо во ВКонтакте. Если планы меняются, запись можно перенести или отменить в том же чате. [Посмотреть кейс на FL.ru](https://www.fl.ru/user/dmn72835/portfolio/8132976/)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=deemon1988&show_icons=true&theme=radical)
+### «Маршрут»: калькулятор доставки сборных грузов
+
+Клиент задаёт маршрут и параметры груза, видит предварительную стоимость и заполняет заявку. Администратор может обновить тарифы и доплаты без правки кода. Это демонстрационная версия.
+
+### TutorFlow: CRM для репетиторского агентства
+
+В демо менеджер ведёт заявки и расписание, ученик и репетитор могут переписываться и получать напоминания об уроках. Сценарий оплаты показан в тестовом режиме.
+
+## Как работаю
+
+Сначала уточняю задачу и согласую, что должно быть готово к сдаче. Затем показываю рабочую версию, чтобы вы могли проверить основной сценарий и дать обратную связь. При передаче проекта объясняю, как им пользоваться и что можно менять самостоятельно.
+
+## Связаться
+
+Расскажите, как у вас сейчас устроены заявки, запись или расчёты и что хочется упростить. Обсудим, с чего стоит начать.
+
+[Написать на Kwork](https://kwork.ru/user/dmitry_tureyko_pro) | [Профиль на FL.ru](https://www.fl.ru/users/dmn72835/portfolio/)
