@@ -73,6 +73,7 @@
 
 - [УралКаркасСтрой](https://github.com/deemon1988/portfolio/blob/main/cases/ural-karkas-stroy/README.md): лендинг строительной компании с описанием услуг и формой заявки.
 - [Хвоя и Тишина](https://github.com/deemon1988/portfolio/blob/main/cases/hvoya-i-tishina/README.md): сайт загородного отеля с обычной и новогодней темами.
+- [Место для событий](https://github.com/deemon1988/portfolio/blob/main/cases/hotel-events-landing/README.md): лендинг для мероприятий в гостинице с каталогом залов и формой заявки на расчёт.
 - [Здоровый Лось](https://github.com/deemon1988/portfolio/blob/main/cases/barbershop-vk/README.md): бот во ВКонтакте для записи к мастеру, переноса и отмены визита.
 - [TutorFlow](https://github.com/deemon1988/portfolio/blob/main/cases/tutorflow/README.md): CRM репетиторского агентства с воронкой заявок, расписанием и чатом.
 - [Монтаж.План](https://github.com/deemon1988/portfolio/blob/main/cases/montazh-plan/README.md): CRM для выездных работ: доска заявок и календарь замеров и монтажей.
